@@ -14,8 +14,8 @@ hello:savefile("hello.out"); -- Save The Portable lua File
 ```
 Build
 ```
-C:\> lua51 Build.lua
-C:\> copy /b lua51.exe+hello.out hello.exe
+C:\> lua Build.lua
+C:\> copy /b lua.exe+hello.out hello.exe
 lua51.exe
 hello.lua
         1 file(s) copied.
