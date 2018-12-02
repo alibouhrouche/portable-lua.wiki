@@ -9,7 +9,7 @@ Build.lua
 hello = plua.new(1); -- Create A New Portable Lua File with One Section
 hello:setfile(1,"hello.lua"); -- Add hello.lua to the section
 hello:SetCharacteristics(1,1); -- Set this section as executable
-hello:rename("hello"); -- rename the section
+hello:rename(1,"hello"); -- rename the section
 hello:savefile("hello.out"); -- Save The Portable lua File
 ```
 Build
