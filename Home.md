@@ -7,7 +7,7 @@ print("Hello, World!");
 Build.lua
 ```lua
 hello = plua.new(1); -- Create A New Portable Lua File with One Section
-hello:setconf(0); -- Set Configuration To 0
+hello:setconf(1); -- Set Configuration To 1
 hello:setfile(1,"hello.lua"); -- Add hello.lua to the section
 hello:SetCharacteristics(1,1); -- Set this section as executable
 hello:rename(1,"hello"); -- rename the section
