@@ -27,6 +27,8 @@
 
     Size : Required For String Only
 
+`pluaf:fseek(Section Number, Position, From Top)` Seek Section To A Specific Position
+
 `pluaf:getn(Section Name)` Get The Number Of A Section
 
 `pluaf:getnofsec()` Get Number Of Sections Same As `#pluaf:list()`
